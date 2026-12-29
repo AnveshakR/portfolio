@@ -11,19 +11,12 @@ h1{font-size:36px;letter-spacing:-0.02em}
 .role{color:#555;margin-top:8px;font-size:18px}
 .intro{margin-top:16px;color:#444;max-width:58ch}
 h2{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:#888;margin:48px 0 20px}
-.card{background:#f7f7f7;border-radius:8px;padding:20px 22px;margin-bottom:16px}
-.card h3{font-size:19px}
-.card h3 span{color:#666;font-weight:400;font-size:15px}
-.card p{margin-top:8px;color:#333}
-.card .meta{margin-top:12px;font-size:13px;color:#888}
-.card .meta b{color:#555;font-weight:600}
-.job{margin-bottom:30px}
+.job{margin-bottom:40px}
+.job p{margin-top:12px;color:#262626}
 .job-head{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:baseline}
 .job-head h3{font-size:19px}
 .job-head h3 span{color:#666;font-weight:400}
 .date{color:#888;font-size:14px;white-space:nowrap}
-ul{margin:12px 0 0 20px}
-li{margin-bottom:8px;color:#262626}
 .skill-group{margin-bottom:18px}
 .skill-group h4{font-size:14px;font-weight:600;margin-bottom:8px}
 .skills{display:flex;flex-wrap:wrap;gap:8px}
@@ -43,51 +36,26 @@ footer{margin-top:56px;padding-top:20px;border-top:1px solid #d6d6d6;color:#888;
 <p class="intro">I build applied ML systems that people actually use. At iManage I ship the things between the model and the user — data pipelines, retrieval, agent tools, and dashboards — so teams can work from the same data.</p>
 </header>
 
-<h2>Selected work</h2>
-<div class="card">
-<h3>Letting the whole company ask its data questions</h3>
-<p>A company-wide MCP server on Databricks that lets agents query SaaS apps and internal databases through one interface. I designed the agent logic, cross-agent communication, and agent definitions for more than a dozen agents, and took it through testing, agent evals, benchmarking, and scaling in a month during the Synapse-to-Databricks migration.</p>
-<p class="meta"><b>Used by</b> over half the company, from developers to C-suite · <b>Load</b> thousands of queries a day · <b>Since launch</b> no server outages</p>
-</div>
-<div class="card">
-<h3>Finding answers in thousands of client meetings</h3>
-<p>SQL handles questions about long meeting transcripts poorly: queries were slow or timed out. I built a RAG system on Databricks with custom chunking, a vector index, and hybrid search (keyword plus fuzzy chunk similarity, chosen by the task) exposed through the MCP.</p>
-<p class="meta"><b>Result</b> query times cut by 10–20x, near-100% retrieval hit rate</p>
-</div>
-<div class="card">
-<h3>Knowing how a customer feels before the meeting</h3>
-<p>Customer feedback lives in surveys, support tickets, meeting transcripts, and product feedback — each written differently. I trained a custom aspect-based sentiment analysis (ABSA) model for each source type and combined them into one live per-account view for the Customer Success team, ahead of renewal and upsell meetings.</p>
-</div>
-
 <h2>Experience</h2>
 <div class="job">
 <div class="job-head"><h3>Machine Learning Engineer <span>· iManage</span></h3><span class="date">Jul 2025 – Present</span></div>
-<ul>
-<li>Own the MCP server and RAG systems above, and keep adding new data sources and agents.</li>
-<li>Moved teams including billing, sales, and research onto automated pipelines connected to the MCP.</li>
-<li>Mentored two interns, a new hire, and an internal rotation who went on to join full-time.</li>
-</ul>
+<p>Most of my work is on a company-wide MCP server on Databricks. It lets people ask questions across our SaaS apps and internal databases, billions of rows in total, without needing to know where the data lives. I designed the agent logic, the agent definitions, and how the agents talk to each other, for more than a dozen agents. It went through testing, agent evals, benchmarking, and scaling in a month, while we were still migrating from Synapse to Databricks. Over half the company has used it, from developers to the C-suite. It handles thousands of queries a day and hasn't had a server outage since launch.</p>
+<p>Some questions don't suit SQL, especially ones about what was said in a long client meeting. Those queries were slow or timed out. I built a custom RAG system over thousands of meeting transcripts, with its own chunking strategies, a vector index, and a hybrid search that mixes keyword and similarity matching depending on the task. Those questions now run 10–20x faster, with a near-100% retrieval hit rate.</p>
+<p>I also built a sentiment analysis system that covers every customer account. People don't write a survey response the way they write a support ticket or talk in a meeting, so I trained a separate aspect-based sentiment model for each type of source. The results feed a live view of what each account is happy and unhappy about, which the Customer Success team checks before renewal and upsell meetings.</p>
+<p>The rest is getting data in and helping people out. I've worked with teams including billing, sales, and research to move their data onto automated pipelines connected to the MCP. I've also mentored two interns, a new hire, and an internal rotation who went on to join full-time.</p>
 </div>
 <div class="job">
 <div class="job-head"><h3>Machine Learning Engineering Intern <span>· iManage</span></h3><span class="date">Jan 2025 – Jul 2025</span></div>
-<ul>
-<li>Built an LLM-based model extracting emerging themes from a rolling month of customer feedback. It flagged a spike in reports of a bug introduced by a version update, which led to a fix.</li>
-<li>Built and scaled production data pipelines in Azure Synapse and Azure ML Studio.</li>
-<li>Built Power BI dashboards for the feedback model and other cross-functional projects.</li>
-</ul>
+<p>Customer feedback was already being sorted into categories, but they were too broad to act on. I built an LLM-based model that looked at the last month of feedback in the biggest categories and pulled out the specific themes, so the UX research team could see what people were actually running into. At one point it picked up a spike in reports of a bug introduced by a version update, which led to a fix.</p>
+<p>I also built and scaled production data pipelines in Azure Synapse and Azure ML Studio, and learned Power BI on the job to build dashboards for this and other projects.</p>
 </div>
 <div class="job">
 <div class="job-head"><h3>Data Scientist <span>· iManage</span></h3><span class="date">Oct 2024 – Jan 2025</span></div>
-<ul>
-<li>Fine-tuned an open-source text embedding model on domain-specific legal data; it outperformed OpenAI's ADA text embedder on MTEB law retrieval benchmarks.</li>
-<li>Improved retrieval-augmented generation (RAG) pipelines for Ask iManage.</li>
-</ul>
+<p>I fine-tuned an open-source text embedding model on legal data to make legal search more relevant. It beat OpenAI's ADA embedder on the MTEB law retrieval benchmarks and in our internal evaluations. I also worked on the RAG pipelines behind products like Ask iManage, so legal questions got more accurate answers.</p>
 </div>
 <div class="job">
 <div class="job-head"><h3>Research Assistant <span>· University of Massachusetts Lowell</span></h3><span class="date">Jan 2024 – May 2024</span></div>
-<ul>
-<li>Hierarchical data-prioritization for a swarm of autonomous underwater vehicles, optimizing communication over limited-bandwidth links.</li>
-</ul>
+<p>I worked on how a swarm of autonomous underwater vehicles should share data when there's very little bandwidth to go around. I developed an algorithm that decides which data matters most, and grouped vehicles with similar tasks and sensors so they sent less of it. I tested it in simulation with Python and HoloOcean, which is built on Unreal Engine.</p>
 </div>
 
 <h2>Skills</h2>
