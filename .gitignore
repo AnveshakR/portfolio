@@ -3,3 +3,4 @@ sketches/
 *.log
 .env
 .env.*
+previews/
