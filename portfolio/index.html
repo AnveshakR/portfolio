@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anveshak Rathore</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#fff;color:#171717;line-height:1.65;-webkit-font-smoothing:antialiased}
+.wrap{max-width:680px;margin:0 auto;padding:72px 24px 96px}
+header{margin-bottom:48px}
+h1{font-size:36px;letter-spacing:-0.02em}
+.role{color:#555;margin-top:8px;font-size:18px}
+.intro{margin-top:16px;color:#444;max-width:58ch}
+.links{margin-top:20px;display:flex;gap:18px;flex-wrap:wrap}
+.links a{color:#171717;text-decoration:none;font-weight:500;border-bottom:1px solid #d4d4d4;padding-bottom:1px}
+.links a:hover{border-color:#171717}
+h2{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:#888;margin:48px 0 20px}
+.job{margin-bottom:36px}
+.job-head{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:baseline}
+.job-head h3{font-size:19px}
+.job-head h3 span{color:#666;font-weight:400}
+.date{color:#888;font-size:14px;white-space:nowrap}
+ul{margin:12px 0 0 20px}
+li{margin-bottom:9px;color:#262626}
+.skills{display:flex;flex-wrap:wrap;gap:8px}
+.skills span{background:#f5f5f5;border-radius:6px;padding:5px 11px;font-size:14px}
+.projects p{margin-bottom:16px}
+.projects a{color:#171717;font-weight:600;text-decoration:none}
+.projects a:hover{text-decoration:underline}
+.edu{margin-bottom:14px}
+.edu b{font-size:17px}
+.edu span{color:#666}
+footer{margin-top:56px;padding-top:20px;border-top:1px solid #eee;color:#888;font-size:14px}
+.accent{color:#2563eb}
+</style></head><body>
+<div class="wrap">
+<header>
+<h1>Anveshak Rathore</h1>
+<p class="role">Machine Learning Engineer at iManage · Chicago</p>
+<p class="intro">I build applied ML systems that people actually use — most recently a company-wide MCP server on Databricks, and a sentiment system covering every customer account. Previously: LLMs, RAG, and data pipelines at iManage.</p>
+<div class="links">
+<a href="https://www.linkedin.com/in/anveshak-rathore/" target="_blank">LinkedIn</a>
+<a href="https://github.com/AnveshakR" target="_blank">GitHub</a>
+<a href="mailto:rathoreanveshak@gmail.com">rathoreanveshak@gmail.com</a>
+</div>
+</header>
+
+<h2>Experience</h2>
+<div class="job">
+<div class="job-head"><h3>Machine Learning Engineer <span>· iManage</span></h3><span class="date">Jul 2025 – Present</span></div>
+<ul>
+<li>Built a company-wide MCP server on Databricks, taking it through testing, agent evals, benchmarking, and scaling in a month during the Synapse-to-Databricks migration. Designed the agent logic, cross-agent communication, and agent definitions for more than a dozen agents. Used by over half the company, from developers to C-suite, with thousands of queries a day and no server outages since launch.</li>
+<li>Built a custom RAG system that makes thousands of long client meeting transcripts searchable through the MCP, using custom chunking and hybrid search. Cut query times by 10–20x on questions SQL handles poorly, with a near-100% retrieval hit rate.</li>
+<li>Built a sentiment analysis system covering every customer account, combining surveys, support tickets, meeting transcripts, and product feedback. Trained a custom aspect-based sentiment analysis (ABSA) model for each source type. Gives the Customer Success team a live view of each account ahead of renewal and upsell meetings.</li>
+<li>Moved teams including billing, sales, and research onto automated pipelines connected to the MCP, so their data can be analyzed alongside the rest of the company's.</li>
+<li>Mentored two interns, a new hire, and an internal rotation who went on to join full-time.</li>
+</ul>
+</div>
+<div class="job">
+<div class="job-head"><h3>Machine Learning Engineering Intern <span>· iManage</span></h3><span class="date">Jan 2025 – Jul 2025</span></div>
+<ul>
+<li>Built an LLM-based model that extracts emerging themes from a rolling month of customer feedback, showing the UX research team the specific issues behind broad complaint categories. It flagged a spike in reports of a bug introduced by a version update, which led to a fix.</li>
+<li>Built and scaled production data pipelines in Azure Synapse and Azure ML Studio, including the one behind the feedback model.</li>
+<li>Built Power BI dashboards for the feedback model and other cross-functional projects, learning the tool on the job.</li>
+</ul>
+</div>
+<div class="job">
+<div class="job-head"><h3>Data Scientist <span>· iManage</span></h3><span class="date">Oct 2024 – Jan 2025</span></div>
+<ul>
+<li>Fine-tuned an open-source text embedding model on domain-specific legal data, enhancing its relevance for legal information retrieval.</li>
+<li>Improved retrieval-augmented generation (RAG) pipelines for Ask iManage, enabling more accurate responses for legal inquiries.</li>
+<li>Performance surpassed OpenAI's ADA text embedder on MTEB law retrieval benchmarks and internal evaluations.</li>
+</ul>
+</div>
+
+<h2>Skills</h2>
+<div class="skills">
+<span>Python</span><span>Databricks</span><span>Azure Synapse</span><span>Azure ML Studio</span><span>LLMs</span><span>RAG</span><span>Vector Databases</span><span>MCP</span><span>Power BI</span><span>SQL</span><span>PyTorch</span><span>NLP</span>
+</div>
+
+<h2>Projects</h2>
+<div class="projects">
+<p><a href="https://github.com/AnveshakR/homeassistant-AI" target="_blank">Home Assistant AI</a> — LangChain toolchains with STT and TTS for home automation.</p>
+<p><a href="https://github.com/AnveshakR/Breast-Cancer-Prediction" target="_blank">Breast Cancer Prediction from Mammograms</a> — Autoencoder-based tumor detection in DICOM images, mitigating negative class bias.</p>
+<p><a href="https://github.com/AnveshakR/poster-generator" target="_blank">Spotify Poster Generator</a> — Custom album posters with a color bar palette extracted from album art.</p>
+</div>
+
+<h2>Education</h2>
+<p class="edu"><b>MS, Computer Science</b> <span>· University of Massachusetts Lowell, 2022–2024</span></p>
+<p class="edu"><b>BTech, Electronics Engineering</b> <span>· VJTI, 2018–2022</span></p>
+
+<footer>Anveshak Rathore — Chicago. Last updated December 2026.</footer>
+</div>
+</body></html>
