@@ -15,8 +15,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Cormorant+Garamond:wght@600&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{min-height:calc(100lvh + 60px)}
-body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#0d0b08;color:#fff;overflow:hidden}
+html,body{min-height:calc(100lvh + 60px);background-color:#5a4536}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#fff;overflow:hidden}
 video.bg{position:absolute;top:-90px;left:0;right:0;width:100%;height:calc(100lvh + 180px);object-fit:cover;z-index:0}
 .shade{position:absolute;top:-90px;left:0;right:0;height:calc(100lvh + 180px);z-index:1;background:linear-gradient(to bottom,rgba(0,0,0,.35),rgba(0,0,0,.15) 45%,rgba(0,0,0,.55))}
 main{position:relative;z-index:2;min-height:100lvh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:24px}
@@ -30,7 +30,7 @@ nav{margin-top:40px;display:flex;gap:32px;flex-wrap:wrap;justify-content:center}
 nav a{color:#fff;text-decoration:none;font-family:'Cormorant Garamond',Georgia,serif;font-size:23px;font-weight:600;padding:6px 2px;border-bottom:1px solid rgba(255,255,255,.35)}
 nav a:hover{border-color:#fff}
 @media (max-width:560px){nav{gap:12px}nav a{font-size:17px}}
-.credit{position:absolute;bottom:14px;right:16px;white-space:nowrap;text-align:right;font-size:clamp(8px,2.4vw,12px);color:rgba(255,255,255,.55);text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.credit{position:absolute;bottom:calc(100lvh - 100svh + 14px + env(safe-area-inset-bottom));right:16px;white-space:nowrap;text-align:right;font-size:clamp(8px,2.4vw,12px);color:rgba(255,255,255,.55);text-shadow:0 1px 8px rgba(0,0,0,.6)}
 </style></head><body>
 <video class="bg" autoplay muted loop playsinline poster="assets/gravesite-poster.jpg" aria-hidden="true">
 <source media="(max-width: 768px)" src="assets/gravesite-720p.mp4" type="video/mp4">
