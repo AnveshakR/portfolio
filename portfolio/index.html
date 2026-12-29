@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Anveshak Rathore</title>
+<title>Anveshak Rathore — Portfolio</title>
+<meta name="description" content="Machine Learning Engineer at iManage. Applied ML systems: MCP, RAG, and sentiment analysis.">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#e9e9e9;color:#171717;line-height:1.65;-webkit-font-smoothing:antialiased}
@@ -9,17 +10,22 @@ header{margin-bottom:48px}
 h1{font-size:36px;letter-spacing:-0.02em}
 .role{color:#555;margin-top:8px;font-size:18px}
 .intro{margin-top:16px;color:#444;max-width:58ch}
-.links{margin-top:20px;display:flex;gap:18px;flex-wrap:wrap}
-.links a{color:#171717;text-decoration:none;font-weight:500;border-bottom:1px solid #d4d4d4;padding-bottom:1px}
-.links a:hover{border-color:#171717}
 h2{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:#888;margin:48px 0 20px}
-.job{margin-bottom:36px}
+.card{background:#f7f7f7;border-radius:8px;padding:20px 22px;margin-bottom:16px}
+.card h3{font-size:19px}
+.card h3 span{color:#666;font-weight:400;font-size:15px}
+.card p{margin-top:8px;color:#333}
+.card .meta{margin-top:12px;font-size:13px;color:#888}
+.card .meta b{color:#555;font-weight:600}
+.job{margin-bottom:30px}
 .job-head{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:baseline}
 .job-head h3{font-size:19px}
 .job-head h3 span{color:#666;font-weight:400}
 .date{color:#888;font-size:14px;white-space:nowrap}
 ul{margin:12px 0 0 20px}
-li{margin-bottom:9px;color:#262626}
+li{margin-bottom:8px;color:#262626}
+.skill-group{margin-bottom:18px}
+.skill-group h4{font-size:14px;font-weight:600;margin-bottom:8px}
 .skills{display:flex;flex-wrap:wrap;gap:8px}
 .skills span{background:#f7f7f7;border-radius:6px;padding:5px 11px;font-size:14px}
 .projects p{margin-bottom:16px}
@@ -29,47 +35,73 @@ li{margin-bottom:9px;color:#262626}
 .edu b{font-size:17px}
 .edu span{color:#666}
 footer{margin-top:56px;padding-top:20px;border-top:1px solid #d6d6d6;color:#888;font-size:14px}
-.accent{color:#2563eb}
 </style></head><body>
 <div class="wrap">
 <header>
 <h1>Anveshak Rathore</h1>
 <p class="role">Machine Learning Engineer at iManage · Chicago</p>
-<p class="intro">I build applied ML systems that people actually use — most recently a company-wide MCP server on Databricks, and a sentiment system covering every customer account. Previously: LLMs, RAG, and data pipelines at iManage.</p>
-
+<p class="intro">I build applied ML systems that people actually use. At iManage I ship the things between the model and the user — data pipelines, retrieval, agent tools, and dashboards — so teams can work from the same data.</p>
 </header>
+
+<h2>Selected work</h2>
+<div class="card">
+<h3>Company-wide MCP server <span>· iManage, Databricks</span></h3>
+<p>An MCP server that lets agents query SaaS apps and internal databases through one interface. I designed the agent logic, cross-agent communication, and agent definitions for more than a dozen agents, and took it through testing, agent evals, benchmarking, and scaling in a month during the Synapse-to-Databricks migration.</p>
+<p class="meta"><b>Used by</b> over half the company, from developers to C-suite · <b>Load</b> thousands of queries a day, 100 concurrent users · <b>Since launch</b> no server outages</p>
+</div>
+<div class="card">
+<h3>Searchable meeting transcripts <span>· RAG on Databricks</span></h3>
+<p>Thousands of long client meeting transcripts were only searchable by SQL, which most questions weren't. I built a custom RAG system with custom chunking, a vector index, and hybrid search (keyword plus fuzzy chunk similarity, chosen by the task) exposed through the MCP.</p>
+<p class="meta"><b>Result</b> query times cut by 10–20x, near-100% retrieval hit rate</p>
+</div>
+<div class="card">
+<h3>Customer sentiment, per account <span>· ABSA across sources</span></h3>
+<p>Customer feedback lives in surveys, support tickets, meeting transcripts, and product feedback — each written differently. I trained a custom aspect-based sentiment analysis (ABSA) model for each source type and combined them into one live per-account view for the Customer Success team, ahead of renewal and upsell meetings.</p>
+</div>
 
 <h2>Experience</h2>
 <div class="job">
 <div class="job-head"><h3>Machine Learning Engineer <span>· iManage</span></h3><span class="date">Jul 2025 – Present</span></div>
 <ul>
-<li>Built a company-wide MCP server on Databricks, taking it through testing, agent evals, benchmarking, and scaling in a month during the Synapse-to-Databricks migration. Designed the agent logic, cross-agent communication, and agent definitions for more than a dozen agents. Used by over half the company, from developers to C-suite, with thousands of queries a day and no server outages since launch.</li>
-<li>Built a custom RAG system that makes thousands of long client meeting transcripts searchable through the MCP, using custom chunking and hybrid search. Cut query times by 10–20x on questions SQL handles poorly, with a near-100% retrieval hit rate.</li>
-<li>Built a sentiment analysis system covering every customer account, combining surveys, support tickets, meeting transcripts, and product feedback. Trained a custom aspect-based sentiment analysis (ABSA) model for each source type. Gives the Customer Success team a live view of each account ahead of renewal and upsell meetings.</li>
-<li>Moved teams including billing, sales, and research onto automated pipelines connected to the MCP, so their data can be analyzed alongside the rest of the company's.</li>
+<li>Own the MCP server and RAG systems above, adding new data sources and agents as teams ask for them.</li>
+<li>Moved teams including billing, sales, and research onto automated pipelines connected to the MCP.</li>
 <li>Mentored two interns, a new hire, and an internal rotation who went on to join full-time.</li>
 </ul>
 </div>
 <div class="job">
 <div class="job-head"><h3>Machine Learning Engineering Intern <span>· iManage</span></h3><span class="date">Jan 2025 – Jul 2025</span></div>
 <ul>
-<li>Built an LLM-based model that extracts emerging themes from a rolling month of customer feedback, showing the UX research team the specific issues behind broad complaint categories. It flagged a spike in reports of a bug introduced by a version update, which led to a fix.</li>
-<li>Built and scaled production data pipelines in Azure Synapse and Azure ML Studio, including the one behind the feedback model.</li>
-<li>Built Power BI dashboards for the feedback model and other cross-functional projects, learning the tool on the job.</li>
+<li>Built an LLM-based model extracting emerging themes from a rolling month of customer feedback. It flagged a spike in reports of a bug introduced by a version update, which led to a fix.</li>
+<li>Built and scaled production data pipelines in Azure Synapse and Azure ML Studio.</li>
+<li>Built Power BI dashboards for the feedback model and other cross-functional projects.</li>
 </ul>
 </div>
 <div class="job">
 <div class="job-head"><h3>Data Scientist <span>· iManage</span></h3><span class="date">Oct 2024 – Jan 2025</span></div>
 <ul>
-<li>Fine-tuned an open-source text embedding model on domain-specific legal data, enhancing its relevance for legal information retrieval.</li>
-<li>Improved retrieval-augmented generation (RAG) pipelines for Ask iManage, enabling more accurate responses for legal inquiries.</li>
-<li>Performance surpassed OpenAI's ADA text embedder on MTEB law retrieval benchmarks and internal evaluations.</li>
+<li>Fine-tuned an open-source text embedding model on domain-specific legal data; it outperformed OpenAI's ADA text embedder on MTEB law retrieval benchmarks.</li>
+<li>Improved retrieval-augmented generation (RAG) pipelines for Ask iManage.</li>
+</ul>
+</div>
+<div class="job">
+<div class="job-head"><h3>Research Assistant <span>· University of Massachusetts Lowell</span></h3><span class="date">Jan 2024 – May 2024</span></div>
+<ul>
+<li>Hierarchical data-prioritization for a swarm of autonomous underwater vehicles, optimizing communication over limited-bandwidth links.</li>
 </ul>
 </div>
 
 <h2>Skills</h2>
-<div class="skills">
-<span>Python</span><span>Databricks</span><span>Azure Synapse</span><span>Azure ML Studio</span><span>LLMs</span><span>RAG</span><span>Vector Databases</span><span>MCP</span><span>Power BI</span><span>SQL</span><span>PyTorch</span><span>NLP</span>
+<div class="skill-group">
+<h4>Languages</h4>
+<div class="skills"><span>Python</span><span>SQL</span><span>C</span><span>C++</span><span>Bash</span></div>
+</div>
+<div class="skill-group">
+<h4>ML and AI</h4>
+<div class="skills"><span>LLMs</span><span>RAG</span><span>Vector Databases</span><span>MCP</span><span>NLP</span><span>PyTorch</span><span>Fine-tuning</span><span>Sentiment Analysis</span></div>
+</div>
+<div class="skill-group">
+<h4>Data and platforms</h4>
+<div class="skills"><span>Databricks</span><span>Azure Synapse</span><span>Azure ML Studio</span><span>Power BI</span><span>Docker</span><span>Linux</span><span>Agile</span></div>
 </div>
 
 <h2>Projects</h2>
